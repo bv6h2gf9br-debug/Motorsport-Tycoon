@@ -1,6 +1,6 @@
 # Motorsport Tycoon – Browser-Version
 
-Spielen im Browser (iPad, PC): **https://bv6h2gf9br-debug.github.io/motorsport-tycoon/**
+Spielen im Browser (iPad, PC): **https://bv6h2gf9br-debug.github.io/Motorsport-Tycoon/**
 
 - Der Ordner `docs/` ist der Godot-Web-Export (Godot 4.7.1, ohne Threads, GitHub Pages).
 - Bei jeder neuen Spielversion wird `docs/` ersetzt. Die Seite zeigt danach automatisch die neue Version
